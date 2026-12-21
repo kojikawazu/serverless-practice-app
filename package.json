@@ -34,7 +34,7 @@
     "github-slugger": "^2.0.0",
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.76.0",
     "vite": "^8.4.4",
